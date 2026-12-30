@@ -1,0 +1,5 @@
+Genflick sprite tools
+The source and examples in this repository are distributed under the MIT license. See LICENSE.
+Dependencies are installed separately and retain their own terms.
+FFmpeg and ffprobe are external executables. See https://ffmpeg.org/legal.html
+The distance transform uses the method of Felzenszwalb and Huttenlocher.
